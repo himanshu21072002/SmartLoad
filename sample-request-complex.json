@@ -1,0 +1,86 @@
+{
+  "truck": {
+    "id": "truck-456",
+    "max_weight_lbs": 44000,
+    "max_volume_cuft": 3000
+  },
+  "orders": [
+    {
+      "id": "ord-101",
+      "payout_cents": 150000,
+      "weight_lbs": 10000,
+      "volume_cuft": 800,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-05",
+      "delivery_date": "2025-12-09",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-102",
+      "payout_cents": 120000,
+      "weight_lbs": 8000,
+      "volume_cuft": 600,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-05",
+      "delivery_date": "2025-12-09",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-103",
+      "payout_cents": 100000,
+      "weight_lbs": 7000,
+      "volume_cuft": 500,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-05",
+      "delivery_date": "2025-12-09",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-104",
+      "payout_cents": 90000,
+      "weight_lbs": 6000,
+      "volume_cuft": 450,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-05",
+      "delivery_date": "2025-12-09",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-105",
+      "payout_cents": 80000,
+      "weight_lbs": 5000,
+      "volume_cuft": 400,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-05",
+      "delivery_date": "2025-12-09",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-201",
+      "payout_cents": 200000,
+      "weight_lbs": 15000,
+      "volume_cuft": 1000,
+      "origin": "Chicago, IL",
+      "destination": "New York, NY",
+      "pickup_date": "2025-12-06",
+      "delivery_date": "2025-12-10",
+      "is_hazmat": false
+    },
+    {
+      "id": "ord-301",
+      "payout_cents": 350000,
+      "weight_lbs": 25000,
+      "volume_cuft": 1500,
+      "origin": "Los Angeles, CA",
+      "destination": "Dallas, TX",
+      "pickup_date": "2025-12-07",
+      "delivery_date": "2025-12-11",
+      "is_hazmat": true
+    }
+  ]
+}
