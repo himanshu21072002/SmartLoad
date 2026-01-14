@@ -47,8 +47,8 @@ OR for local development:
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd assignment
+git clone https://github.com/himanshu21072002/SmartLoad.git
+cd SmartLoad.git
 
 # Build and start the service
 docker compose up --build
